@@ -77,3 +77,10 @@ record states its own limits, including the environment it was and was not run i
 ## Licence
 
 Apache-2.0. See `LICENSE` and `NOTICE`.
+
+## Related
+
+<!-- related:begin -->
+- [`algovoi-probityai`](https://github.com/chopmob-cloud/algovoi-probityai): the offline verifier and byte-pinned vectors for the refund and receipt binding case
+- [`algovoi-verify-it-yourself`](https://github.com/chopmob-cloud/algovoi-verify-it-yourself): the offline trust test that uses no AlgoVoi code
+<!-- related:end -->
