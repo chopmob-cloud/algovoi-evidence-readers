@@ -81,6 +81,14 @@ Apache-2.0. See `LICENSE` and `NOTICE`.
 ## Related
 
 <!-- related:begin -->
+Part of the AlgoVoi **compliance** category — [browse the compliance category](https://github.com/chopmob-cloud?tab=repositories&q=topic%3Acompliance).
+
 - [`algovoi-probityai`](https://github.com/chopmob-cloud/algovoi-probityai): the offline verifier and byte-pinned vectors for the refund and receipt binding case
 - [`algovoi-verify-it-yourself`](https://github.com/chopmob-cloud/algovoi-verify-it-yourself): the offline trust test that uses no AlgoVoi code
+- [`algovoi-audit-verifier`](https://github.com/chopmob-cloud/algovoi-audit-verifier): Standalone reference verifier for AlgoVoi selective-disclosure audit bundles
+- [`algovoi-crest-joint-harness`](https://github.com/chopmob-cloud/algovoi-crest-joint-harness): AlgoVoi x Crest joint conformance harness (joint-harness-v0)
+- [`algovoi-receipt-verifier`](https://github.com/chopmob-cloud/algovoi-receipt-verifier): Cryptographic verifier for AlgoVoi JWS compliance receipts
+- [`algovoi-ube`](https://github.com/chopmob-cloud/algovoi-ube): Independent Apache-2.0 conformance harness for NTI-1, plus a Keystone coverage map
+- [`algovoi-vcs`](https://github.com/chopmob-cloud/algovoi-vcs): AlgoVoi Verifiable Compliance Suite — public documentation and addon interfaces
+- [`algovoi-webhook-verifier`](https://github.com/chopmob-cloud/algovoi-webhook-verifier): Cryptographic verifier for AlgoVoi webhook signatures (v1 HMAC-SHA256 + v2 HKDF-SHA256/HMAC-SHA384)
 <!-- related:end -->
